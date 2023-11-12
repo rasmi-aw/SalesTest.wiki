@@ -12,3 +12,10 @@ running the app can be done in two ways, first: using ide (ex: intellij-idea) ru
 ![Console](https://raw.githubusercontent.com/rasmi-aw/SalesTest/master/docs/console.png)
 ### 2.1 in browser:
 ![Browser](https://raw.githubusercontent.com/rasmi-aw/SalesTest/master/docs/browser.png)
+
+## 3-Where is the Code ?
+the code is put under the main folder
+
+## 4-Where are the tests ?
+the tests are put under test folder
+
